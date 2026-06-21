@@ -580,7 +580,7 @@ export default function App() {
 
               <div className="relative aspect-square max-w-sm mx-auto rounded-3xl overflow-hidden border border-white/60 shadow-2xl shadow-[#1E3A5F]/5 bg-[#E8E4F0] z-10">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=600&fit=crop&auto=format"
+                  src="/ariann.jpg"
                   alt="Arianne Ríos — desarrolladora de software"
                   className="w-full h-full object-cover"
                 />
