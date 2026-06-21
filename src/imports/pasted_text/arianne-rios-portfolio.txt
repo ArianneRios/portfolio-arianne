@@ -1,0 +1,307 @@
+Quiero que diseñes una versión mucho más profesional, premium y elaborada de mi portafolio personal en Figma.
+
+IMPORTANTE:
+No quiero que copies una captura de navegador ni que incluyas barras de Chrome, paneles laterales, ventanas del sistema o elementos externos. Diseña una landing page limpia directamente en Figma, como si fuera un producto final profesional.
+
+Contexto:
+El portafolio es de Arianne Ríos Llanos, estudiante de Informática con enfoque en Ciencia de Datos, Inteligencia Artificial, Desarrollo Web, Bases de Datos y Soporte IT.
+
+La propuesta actual me gusta como base porque es limpia y tiene una paleta suave, pero todavía se ve demasiado simple. Quiero que la mejores muchísimo para que se vea como un portafolio tecnológico premium, moderno, elegante, juvenil y memorable.
+
+Objetivo:
+Crear una landing page completa de portafolio personal con estética profesional, tecnológica y femenina/suave, sin verse infantil. Debe sentirse como una web real para postular a prácticas, oportunidades laborales, proyectos tecnológicos y networking profesional.
+
+Paleta base:
+
+* Azul profundo: #1E3A5F
+* Azul medio: #3F6BA5
+* Lavanda suave: #C9A0C0
+* Rosado pastel: #D89AB8
+* Coral suave: #E8A598
+* Verde agua: #4A8A7A
+* Blanco cálido: #F8F7F5
+* Gris lila suave: #F0EEF5
+* Texto oscuro: #2D2D3A
+
+Quiero mantener esta paleta, pero usarla de forma más interesante.
+
+Dirección visual:
+
+* Diseño premium, limpio y moderno.
+* Más profundidad visual.
+* Más contraste entre secciones.
+* Fondos diferentes por sección, pero suaves y coherentes.
+* Cards blancas o casi blancas con bordes de color sutiles.
+* Bordes finos, sombras elegantes y pequeños acentos visuales.
+* Nada infantil, nada caricaturesco.
+* No usar muñequitos ni ilustraciones tipo cartoon.
+* Usar elementos abstractos tecnológicos: dashboards, datos, grids suaves, líneas, nodos, ondas, orbes de luz y mockups.
+
+Estructura completa:
+
+1. Navbar
+   Diseña un navbar flotante y sticky, con fondo blanco translúcido, blur, sombra suave y bordes redondeados.
+   Debe incluir:
+
+* logo circular “AR”
+* nombre Arianne Ríos
+* navegación: Inicio, Sobre mí, Habilidades, Proyectos, Experiencia, Contacto
+* botón destacado “Descargar CV”
+
+El estado activo debe verse elegante, con una línea o punto inferior en lavanda/rosado.
+
+2. Hero
+   Esta debe ser la sección más impactante.
+
+Contenido:
+
+* Chips superiores: Data Science & AI, React, Firebase, IT Support, Databases
+* Título grande: “Hola, soy Arianne Ríos Llanos”
+* Subtítulo profesional: “Estudiante de Informática con mención en Ciencia de Datos e Inteligencia Artificial”
+* Texto breve sobre creación de soluciones tecnológicas
+* Botones: “Ver proyectos” y “Contactarme”
+* Iconos sociales pequeños
+
+Diseño visual:
+
+* Fondo con gradiente muy suave, grid tecnológico casi invisible y orbes de luz.
+* A la derecha, crear una composición más potente: puede ser una tarjeta visual tipo dashboard/data, mockup tecnológico, panel con métricas, visual 3D abstracto o imagen profesional integrada en una card.
+* Agregar tarjetas flotantes con métricas o skills, por ejemplo:
+
+  * “Data & AI”
+  * “12+ skills”
+  * “React • Firebase • Data”
+  * “La Paz, Bolivia”
+* Que no se vea vacío. Debe verse premium y memorable.
+
+3. Sobre mí
+   Fondo diferente al Hero: blanco cálido con un tinte lavanda o rosado muy suave.
+
+Encabezado:
+
+* etiqueta pequeña “SOBRE MÍ”
+* líneas decorativas laterales
+* título: “Tecnología con propósito”
+
+Diseño:
+
+* layout en dos columnas
+* lado izquierdo: imagen o mockup visual con marco elegante
+* lado derecho: texto, estadísticas y cards de enfoque
+
+Cards de enfoque:
+
+* Desarrollo Web
+* Data Science
+* Inteligencia Artificial
+* Bases de Datos
+* Soporte IT
+
+Cada card debe tener:
+
+* fondo blanco
+* borde sutil de color según categoría
+* icono limpio
+* hover sugerido
+* sombra suave
+
+4. Habilidades
+   Fondo gris-lila suave o azul muy claro, distinto al anterior.
+
+Título:
+“Habilidades técnicas”
+
+Organizar en 6 cards:
+
+* Data & AI
+* Web Development
+* Databases & Cloud
+* IT Support
+* Office & Tools
+* Soft Skills
+
+Cada card debe tener:
+
+* fondo blanco limpio
+* borde superior o lateral de color
+* chips internos
+* buena separación
+* diseño premium
+
+No usar degradados fuertes dentro de las tarjetas.
+
+5. Proyectos destacados
+   Esta sección debe verse como una sección estrella.
+
+Fondo:
+blanco cálido con orbes azul/lavanda muy sutiles.
+
+Título:
+“Proyectos destacados”
+
+Crear 3 cards grandes:
+
+* CV TCA Builder
+* UMSA Cloud Storage Demo
+* Pastelería E-commerce
+
+Cada proyecto debe tener:
+
+* imagen grande arriba
+* categoría pequeña
+* título fuerte
+* descripción breve
+* tags de tecnologías
+* botones “Demo” y “Código”
+
+Mejorar mucho las cards:
+
+* altura consistente
+* sombra premium
+* borde sutil
+* hover con zoom leve en imagen
+* overlay suave
+* botones más profesionales
+
+Una opción interesante:
+Destacar un proyecto como “Featured Project” con una card más grande o una etiqueta especial.
+
+6. Experiencia profesional
+   Fondo azul/lila muy suave.
+
+Diseñar una línea de tiempo elegante y editorial.
+
+Cada experiencia debe verse en una card horizontal:
+
+* cargo
+* empresa/institución
+* descripción breve
+* fecha en badge
+* tags pequeños si corresponde
+* nodo conectado por línea vertical
+
+Debe sentirse profesional, no como una lista simple.
+
+7. Educación & aprendizaje
+   Fondo diferente al de Experiencia, pero coherente.
+
+Diseñar cards tipo timeline:
+
+* Ciencia de Datos e Inteligencia Artificial — UMSA
+* Desarrollo Web con React y Firebase
+* Bases de Datos y Proyectos Tecnológicos
+
+Cada card debe tener:
+
+* icono
+* título
+* institución o tipo de formación
+* fecha en badge
+* descripción breve
+* tags pequeños
+
+8. Logros & Credenciales
+   Fondo claro con tinte rosado/lavanda suave.
+
+Crear una grilla de 4 cards:
+
+* Certificaciones destacadas
+* Liderazgo & voluntariado
+* Certificaciones y cursos
+* Idiomas
+
+Las cards deben verse más elaboradas:
+
+* icono grande limpio
+* borde de color
+* bullets elegantes
+* buena jerarquía
+* mucho aire visual
+* fondo blanco limpio
+
+9. Contacto
+   Esta sección debe verse muy profesional y atractiva.
+
+Fondo:
+gradiente suave entre blanco cálido, lila claro y azul grisáceo.
+
+Título:
+“Hablemos juntas”
+
+Layout en dos columnas:
+Izquierda:
+
+* GitHub
+* LinkedIn
+* Instagram
+* Email
+* La Paz, Bolivia
+
+Derecha:
+Formulario con:
+
+* nombre
+* email
+* mensaje
+* botón “Enviar mensaje”
+
+Diseño:
+
+* cards blancas limpias con borde de color
+* hover sugerido con borde más fuerte
+* flecha pequeña de interacción
+* formulario con borde premium
+* inputs con focus elegante
+* botón principal azul profundo con sombra
+
+La sección debe sentirse como una invitación real a contactarme, no como un formulario plano.
+
+10. Footer
+    Footer moderno con fondo azul profundo.
+    Incluir:
+
+* “Developed with ♥ by Arianne Ríos Llanos”
+* iconos sociales
+* link “Volver arriba”
+
+Debe verse elegante, compacto y profesional.
+
+Detalles de diseño obligatorios:
+
+* Cambiar suavemente el color de fondo por sección.
+* Mantener coherencia visual en toda la landing.
+* Usar encabezados de sección consistentes:
+
+  * etiqueta superior en mayúsculas
+  * líneas decorativas laterales
+  * título grande
+  * palabra destacada con degradado
+* Usar cards blancas limpias, no degradados internos fuertes.
+* Usar bordes sutiles de color según categoría.
+* Usar sombras suaves y profundidad.
+* Usar orbes, blobs y grids muy sutiles.
+* Mantener diseño claro y respirable, pero no vacío.
+* No usar elementos infantiles.
+* No usar colores chillones.
+* No usar imágenes genéricas sin intención.
+
+Interacciones sugeridas:
+Representar visualmente:
+
+* hover en cards
+* hover en botones
+* focus en inputs
+* estado activo del navbar
+* selección o borde resaltado en cards de habilidades
+
+Responsive:
+Crear también una versión móvil o al menos preparar el diseño para móvil:
+
+* navbar compacto
+* hero en una columna
+* cards apiladas
+* contacto en una columna
+* buen espaciado
+
+Resultado esperado:
+Quiero una propuesta mucho más fuerte que la actual. Debe verse como un portafolio tecnológico premium, moderno, juvenil y profesional. Debe tener más personalidad visual, mejor uso de fondos por sección, mejores cards, mejor Hero, mejor Proyectos y mejor Contacto.
